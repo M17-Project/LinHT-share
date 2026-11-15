@@ -158,7 +158,7 @@ blocks:
     label: Baseband sink device
     short_id: b
     type: str
-    value: hw:0,1
+    value: hw:SX1255,1
   states:
     bus_sink: false
     bus_source: false

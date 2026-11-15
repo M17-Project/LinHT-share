@@ -134,7 +134,7 @@ blocks:
     label: Baseband source device (SX1255)
     short_id: d
     type: str
-    value: hw:0,0
+    value: hw:SX1255
   states:
     bus_sink: false
     bus_source: false

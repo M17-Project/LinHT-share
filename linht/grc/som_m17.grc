@@ -113,7 +113,7 @@ blocks:
     affinity: ''
     alias: ''
     comment: ''
-    device_name: hw:0,1
+    device_name: hw:SX1255,1
     num_inputs: '2'
     ok_to_block: 'True'
     samp_rate: samp_rate
@@ -130,7 +130,7 @@ blocks:
     affinity: ''
     alias: ''
     comment: ''
-    device_name: '"hw:0,0"'
+    device_name: '"hw:SX1255"'
     maxoutbuf: '0'
     minoutbuf: '0'
     num_outputs: '2'

@@ -68,7 +68,7 @@ blocks:
     affinity: ''
     alias: ''
     comment: Audio output
-    device_name: hw:wm8960audio
+    device_name: hw:AUDIO
     num_inputs: '1'
     ok_to_block: 'True'
     samp_rate: '8000'
@@ -85,7 +85,7 @@ blocks:
     affinity: ''
     alias: ''
     comment: Microphone input
-    device_name: hw:wm8960audio
+    device_name: hw:AUDIO
     maxoutbuf: '0'
     minoutbuf: '0'
     num_outputs: '1'
