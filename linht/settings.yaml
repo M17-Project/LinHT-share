@@ -27,6 +27,8 @@ settings:
     backlight: true
     brightness: 255             #0..255
     timeout: 15                 #seconds before auto-off
+  gnss:
+    enabled: false              #GNSS receiver on, false keeps it in standby
   rf:
     freq_corr: 0.0              #reference frequency correction, ppm
     calibrated: false           #set to true if the baseband compensation parameters are valid
