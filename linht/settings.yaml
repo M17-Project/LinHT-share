@@ -59,7 +59,7 @@ tetra:
 channels:
   vfo_0:
     active: true
-    fg: "/usr/share/linht/grc/som_m17_ptt.py"
+    fg: "/usr/bin/linht-m17"       #M17 in C, or a GNU Radio flowgraph (.py)
     tx_freq: 433475000          #Hz
     rx_freq: 433475000          #Hz
     bw: 12.5e3                  #Hz
