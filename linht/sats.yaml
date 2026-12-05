@@ -1,0 +1,43 @@
+#Satellites for the SATS screen of linht-menu: passes, live position and
+#Doppler-corrected reception of the downlink. The orbits come from TLEs in
+#/var/lib/linht/tle.txt (copy them there or run linht-tle-fetch), matched by
+#the NORAD number. The LinHT receives 356-512 MHz: only 70 cm downlinks.
+#Frequencies change, check them at amsat.org before relying on them.
+#
+#  name      shown name, up to 15 characters
+#  norad     NORAD catalogue number, as in the TLE
+#  downlink  Hz, what the LinHT receives
+#  uplink    Hz, 0 when there is none (shown only)
+#  mode      of the downlink: FM, USB or LSB
+
+satellites:
+  - name: "ISS"
+    norad: 25544
+    downlink: 437800000         #FM voice repeater
+    uplink: 145990000           #67 Hz CTCSS
+    mode: "FM"
+  - name: "SO-50"
+    norad: 27607
+    downlink: 436795000         #FM repeater
+    uplink: 145850000           #67 Hz CTCSS
+    mode: "FM"
+  - name: "LilacSat-2"
+    norad: 40908
+    downlink: 437200000         #FM repeater
+    uplink: 144390000
+    mode: "FM"
+  - name: "AO-27"
+    norad: 22825
+    downlink: 436795000         #FM repeater, on at times only
+    uplink: 145850000
+    mode: "FM"
+  - name: "FO-29"
+    norad: 24278
+    downlink: 435850000         #linear, 435.800-435.900, inverting
+    uplink: 145950000
+    mode: "USB"
+  - name: "RS-44"
+    norad: 44909
+    downlink: 435640000         #linear, 435.610-435.670, inverting
+    uplink: 145965000
+    mode: "USB"

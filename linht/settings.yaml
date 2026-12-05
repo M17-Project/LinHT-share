@@ -31,6 +31,11 @@ settings:
     enabled: false              #GNSS receiver on, false keeps it in standby
   rx_agc:
     enabled: true               #receive AGC, false keeps the frontend gains
+  qth:
+    locator: ""                 #Maidenhead locator, Setup sets lat and lon from it
+    lat: 0.0                    #observer latitude for SATS without a GNSS fix, degrees north
+    lon: 0.0                    #observer longitude, degrees east (0.0 0.0: not set)
+    alt: 0                      #observer altitude, metres
   rf:
     freq_corr: 0.0              #reference frequency correction, ppm
     calibrated: false           #set to true if the baseband compensation parameters are valid
