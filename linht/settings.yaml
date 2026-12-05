@@ -31,6 +31,9 @@ settings:
     enabled: false              #GNSS receiver on, false keeps it in standby
   rx_agc:
     enabled: true               #receive AGC, false keeps the frontend gains
+  ssb:
+    low_cut: 300                #USB/LSB audio filter, lower edge, Hz
+    high_cut: 3000              #upper edge, Hz, up to 3500
   qth:
     locator: ""                 #Maidenhead locator, Setup sets lat and lon from it
     lat: 0.0                    #observer latitude for SATS without a GNSS fix, degrees north
