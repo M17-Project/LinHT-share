@@ -18,6 +18,7 @@ frontend:
 
 #Hardware settings
 settings:
+  callsign: "L1NHT"             #station callsign, for all modes, up to 9 characters
   timezone: 2.0                 #UTC-referenced timezone offset
   keyboard:
     backlight: true
@@ -79,7 +80,6 @@ channels:
       ctcss_tone: 0.0           #frequency in Hz or 0.0 if disabled
       ctcss_tx: false
       ctcss_rx: false
-      src: "L1NHT"              #M17 source
       dst: "@ALL"               #M17 destination
       can: 0                    #M17 Channel Access Number
       encrypted: false
@@ -102,7 +102,6 @@ channels:
       ctcss_tone: 127.3         #frequency in Hz or null if disabled
       ctcss_tx: true
       ctcss_rx: true
-      src: ''                   #M17 source
       dst: ''                   #M17 destination
       can: 0                    #M17 Channel Access Number
       encrypted: false
