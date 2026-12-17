@@ -9,7 +9,7 @@ frontend:
   rf_switch: 0                  #0 - receive path, 1 - transmit path
   atten_0: 0.0                  #first RX attenuator, dB
   atten_1: 0.0                  #second RX attenuator, dB
-  lna_gain: 20                  #dB
+  lna_gain: 48                  #dB, 48 42 36 24 12 0, the receive AGC goes down from here
   pga_gain: 24                  #dB
   dac_gain: 0                   #dB
   mix_gain: -13.5               #dB
