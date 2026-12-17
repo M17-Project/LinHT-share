@@ -30,6 +30,7 @@ settings:
     backlight: true
     brightness: 255             #0..255
     timeout: 15                 #seconds before auto-off
+    on_rx: false                #light on while receiving, display and keypad as enabled
   gnss:
     enabled: false              #GNSS receiver on, false keeps it in standby
   rx_agc:
