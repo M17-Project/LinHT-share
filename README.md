@@ -1,4 +1,7 @@
 # LinHT-share
-- Fonts from Ubuntu
-- Icons by [Lollo](https://github.com/LolloDev5123) from the M17 discord
 - GNU Radio flowgraphs
+- Default settings and the satellite list
+- Pictures shown while the radio starts
+- A ringtone: "SMS" in Morse, recorded by OE3ANC
+
+The M17 logo is a trademark of Wojciech Kaczmarski, SP5WWP.
