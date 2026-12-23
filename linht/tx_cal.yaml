@@ -1,0 +1,47 @@
+# Default TX calibration (DPD) for a LinHT without its own
+# /var/lib/linht/factory/tx_cal.yaml, read from here only while that file
+# does not exist. Measured on one unit (SP5WWP's, CAL 4, 2026-12-08, the
+# first entries 2026-12-03 with a B210): each PA differs a little, CAL 4 with
+# a dummy load gives a radio its own.
+#
+# dpd_re, dpd_im: the measured gain of the transmitter,
+#   G(a) = 1 + c2*a^2 + c4*a^4 + c6*a^6, a = |baseband| / amplitude.
+#   The predistorter is the INVERSE of a*G(a), not G itself.
+# mix_gain: SX1255 mixer gain in dB, amplitude: peak baseband level of the
+#   signal before DPD, 1 = full scale. The entries are the TX power levels of
+#   TETRA, SSB, CARI and RADE (caltab.h) and the usual three.
+# No i_dc, q_dc here: the LO leakage depends on the chip. Without them the
+#   programs work as without a file: CAL 1, or TETRA's own LO calibration.
+tx_cal:
+  - mix_gain: -13.5
+    amplitude: 0.50
+    dpd_re: [1.0680, -2.8608, 1.5902]
+    dpd_im: [-0.2335, 0.4537, -0.2337]
+  - mix_gain: -19.5
+    amplitude: 0.46
+    dpd_re: [0.4942, -0.5003, 0.1917]
+    dpd_im: [-0.1207, 0.1660, -0.0710]
+  - mix_gain: -19.5
+    amplitude: 0.50
+    dpd_re: [0.6025, -0.7551, 0.3765]
+    dpd_im: [-0.1050, 0.1843, -0.1018]
+  - mix_gain: -19.5
+    amplitude: 0.64
+    dpd_re: [0.6543, -0.7730, 0.1934]
+    dpd_im: [-0.0992, 0.1918, -0.1464]
+  - mix_gain: -19.5
+    amplitude: 0.71
+    dpd_re: [0.7983, -1.2013, 0.4470]
+    dpd_im: [-0.0288, 0.0136, -0.0197]
+  - mix_gain: -19.5
+    amplitude: 0.80
+    dpd_re: [1.0751, -2.1413, 1.0781]
+    dpd_im: [0.0737, -0.2494, 0.1744]
+  - mix_gain: -23.5
+    amplitude: 0.42
+    dpd_re: [0.2993, -0.2332, 0.0738]
+    dpd_im: [-0.0986, 0.1117, -0.0466]
+  - mix_gain: -25.5
+    amplitude: 0.37
+    dpd_re: [0.1500, -0.0512, -0.0002]
+    dpd_im: [-0.0503, 0.0284, -0.0034]
